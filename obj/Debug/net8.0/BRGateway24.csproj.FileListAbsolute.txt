@@ -1,0 +1,443 @@
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.Development.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.staticwebassets.endpoints.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.exe
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.deps.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.runtimeconfig.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.pdb
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Core.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Identity.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\FastMember.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\PhoneNumbers.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.Web.Http.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\RestSharp.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.File.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.MSSqlServer.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.PeriodicBatching.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.ClientModel.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\BRNetSecurity.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\ImagesStuff.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\bin\Debug\net8.0\SeCy.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.AssemblyReference.cache
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.GeneratedMSBuildEditorConfig.editorconfig
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfoInputs.cache
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfo.cs
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.CoreCompileInputs.cache
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cs
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cache
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\scopedcss\bundle\BRGateway24.styles.css
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.development.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGatewa.B4D34F90.Up2Date
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\refint\BRGateway24.dll
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.pdb
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.genruntimeconfig.cache
+E:\Source\API FROM INDIA\BRNetApi\BRGateway24-Sidama\obj\Debug\net8.0\ref\BRGateway24.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.Development.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.staticwebassets.endpoints.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.exe
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.deps.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.runtimeconfig.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.pdb
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Core.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Identity.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\FastMember.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\PhoneNumbers.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.Web.Http.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\RestSharp.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.File.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.MSSqlServer.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.PeriodicBatching.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.ClientModel.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.Memory.Data.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\BRNetSecurity.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\bin\Debug\net8.0\SystemSecurity.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.AssemblyReference.cache
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfoInputs.cache
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfo.cs
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.CoreCompileInputs.cache
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cs
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cache
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\scopedcss\bundle\BRGateway24.styles.css
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.development.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGatewa.B4D34F90.Up2Date
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\refint\BRGateway24.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.pdb
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.genruntimeconfig.cache
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\ref\BRGateway24.dll
+D:\CS Nimble\Clients\Wasasa\BRGateway24-Sidama 1\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.Development.json
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.json
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.staticwebassets.endpoints.json
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.exe
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.deps.json
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.runtimeconfig.json
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.pdb
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Core.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Identity.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\FastMember.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\PhoneNumbers.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.Web.Http.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\RestSharp.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.File.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.MSSqlServer.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.PeriodicBatching.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.ClientModel.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\BRNetSecurity.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\bin\Debug\net8.0\SystemSecurity.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.AssemblyReference.cache
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfoInputs.cache
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfo.cs
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.CoreCompileInputs.cache
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cs
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cache
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\scopedcss\bundle\BRGateway24.styles.css
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.development.json
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGatewa.B4D34F90.Up2Date
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\refint\BRGateway24.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.pdb
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.genruntimeconfig.cache
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\ref\BRGateway24.dll
+D:\Gerald\Nimble\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.Development.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.staticwebassets.endpoints.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.exe
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.deps.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.runtimeconfig.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.pdb
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Core.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Identity.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\FastMember.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\PhoneNumbers.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Web.Http.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\RestSharp.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.File.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.MSSqlServer.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.PeriodicBatching.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.ClientModel.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Memory.Data.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRNetSecurity.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\SystemSecurity.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.AssemblyReference.cache
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfoInputs.cache
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfo.cs
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.CoreCompileInputs.cache
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cs
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cache
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\scopedcss\bundle\BRGateway24.styles.css
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.development.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGatewa.B4D34F90.Up2Date
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\refint\BRGateway24.dll
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.pdb
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.genruntimeconfig.cache
+D:\CS PROJECTS\CS PROJECTS\Aemfi Matamamen API for 3rd party\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\ref\BRGateway24.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\DBConn\DBConn.exe.config
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.Development.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\appsettings.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.staticwebassets.endpoints.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.exe
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.deps.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.runtimeconfig.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRGateway24.pdb
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Core.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Azure.Identity.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\FastMember.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\PhoneNumbers.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Web.Http.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\RestSharp.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.File.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.MSSqlServer.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Serilog.Sinks.PeriodicBatching.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.ClientModel.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\BRNetSecurity.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\bin\Debug\net8.0\SystemSecurity.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.AssemblyReference.cache
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfoInputs.cache
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.AssemblyInfo.cs
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.csproj.CoreCompileInputs.cache
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cs
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\scopedcss\bundle\BRGateway24.styles.css
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.development.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\swae.build.ex.cache
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGatewa.B4D34F90.Up2Date
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\refint\BRGateway24.dll
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.pdb
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\BRGateway24.genruntimeconfig.cache
+D:\Projects\BRGateway24-Api\BRGateway24-Api\BRGateway24-Sidama\obj\Debug\net8.0\ref\BRGateway24.dll

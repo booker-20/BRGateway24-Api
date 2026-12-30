@@ -1,0 +1,392 @@
+[
+  {
+    "ContainingType": "BRGateway24.Controllers.AccountController",
+    "Method": "GetAccountBalance",
+    "RelativePath": "Account/GetAccountBalance",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountbalmodel",
+        "Type": "BRGateway24.Models.AccountVerificationDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.AccountController",
+    "Method": "GetAccountsList",
+    "RelativePath": "Account/GetAccountsList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountdetailsmodel",
+        "Type": "BRGateway24.Models.AccountVerificationDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.AccountController",
+    "Method": "GetAccountTransactionHistory",
+    "RelativePath": "Account/GetAccountTransactionHistory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountdetailsmodel",
+        "Type": "BRGateway24.Models.AccountTransactionHistory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.AccountController",
+    "Method": "GetAccountVerificationDetails",
+    "RelativePath": "Account/GetAccountVerificationDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountdetailsmodel",
+        "Type": "BRGateway24.Models.AccountVerificationDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.AccountController",
+    "Method": "GetClientLoanHistory",
+    "RelativePath": "Account/GetClientLoanHistory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountbalmodel",
+        "Type": "BRGateway24.Models.AccountVerificationDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.AccountController",
+    "Method": "GetKYCFromAccount",
+    "RelativePath": "Account/GetKYCFromAccount",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountbalmodel",
+        "Type": "BRGateway24.Models.AccountVerificationDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.CommonController",
+    "Method": "GetBranchList",
+    "RelativePath": "Common/GetBranchList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountdetailsmodel",
+        "Type": "BRGateway24.Models.GeneralCall",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.CommonController",
+    "Method": "GetCodeDetails",
+    "RelativePath": "Common/GetCodes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "codeDetails",
+        "Type": "BRGateway24.Models.CodeDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.MainResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.LoanController",
+    "Method": "GetClientLoanHistoryAsync",
+    "RelativePath": "Loan/GetClientLoanHistory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanDetailsRequest",
+        "Type": "BRGateway24.Models.CLientBasedOnAccountRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.MainResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.LoanController",
+    "Method": "LoanDetailsAsync",
+    "RelativePath": "Loan/LoanDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanDetailsRequest",
+        "Type": "BRGateway24.Models.LoanDetailsRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.MainResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.TokenController",
+    "Method": "Generate",
+    "RelativePath": "Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BRGateway24.Models.HeaderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.LoginReq",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.TransactionController",
+    "Method": "InternalTransfer",
+    "RelativePath": "Transaction/IntenalTransfer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "internalTransferRequest",
+        "Type": "BRGateway24.Models.InternalTransferRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.MainResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.TransactionController",
+    "Method": "MultiTransferTransaction",
+    "RelativePath": "Transaction/MultiTransferTransaction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountdetailsmodel",
+        "Type": "BRGateway24.Models.MultiTransaction",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.TransactionController",
+    "Method": "SingleTransferTransaction",
+    "RelativePath": "Transaction/SingleTransferTransaction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountdetailsmodel",
+        "Type": "BRGateway24.Models.SingleTransaction",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.ExternalResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BRGateway24.Controllers.TransactionController",
+    "Method": "TransactionReversal",
+    "RelativePath": "Transaction/TransactionReversal",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "transactionReversalRequest",
+        "Type": "BRGateway24.Models.TransactionReversalRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BRGateway24.Models.MainResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

@@ -1,0 +1,637 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\welfaremanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\welfaremanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\getloanapplicationstatuscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\getloanapplicationstatuscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\models\\transactionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:models\\transactionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\commoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\commoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\models\\commonmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:models\\commonmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\common\\commonrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\common\\commonrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\security\\systemsecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\security\\systemsecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\account\\accountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\account\\accountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\helpers\\validaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:helpers\\validaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\standingordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\standingordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\swiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\swiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\ministatementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\ministatementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\loancalculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\loancalculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\getloanappraisalstatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\getloanappraisalstatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\getloanappraisaldetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\getloanappraisaldetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\divrebatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\divrebatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\depositcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\depositcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\dashboardetailscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\dashboardetailscontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\dataaccess\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:dataaccess\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\chequecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\chequecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\controllers\\cardmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\cardmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\transactions\\transactionsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\transactions\\transactionsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\models\\accountmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:models\\accountmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\security\\isystemsecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\security\\isystemsecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\common\\icommonrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\common\\icommonrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\helpers\\authenticateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:helpers\\authenticateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\transactions\\itransactionsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\transactions\\itransactionsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\models\\clientmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:models\\clientmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\dataaccess\\datareaderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:dataaccess\\datareaderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\cs projects\\cs projects\\aemfi matamamen api for 3rd party\\brgateway24-api\\brgateway24-sidama\\repository\\loans\\loansrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\loans\\loansrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WelfareManagementController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\WelfareManagementController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WelfareManagementController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\WelfareManagementController.cs",
+              "RelativeToolTip": "Controllers\\WelfareManagementController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T11:36:37.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAOMBAAAAAAAAAADwv+4BAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T08:35:41.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TransactionController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAIwGoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T09:58:09.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransactionModel.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\TransactionModel.cs",
+              "RelativeDocumentMoniker": "Models\\TransactionModel.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\TransactionModel.cs",
+              "RelativeToolTip": "Models\\TransactionModel.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAcwAUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T10:01:17.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "Controllers\\ClientController.cs",
+              "ViewState": "AgIAAI8HAAAAAAAAAAAAALoHAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T09:01:10.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetLoanApplicationstatusControllers.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanApplicationstatusControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\GetLoanApplicationstatusControllers.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanApplicationstatusControllers.cs",
+              "RelativeToolTip": "Controllers\\GetLoanApplicationstatusControllers.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:38:11.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommonController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\CommonController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CommonController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\CommonController.cs",
+              "RelativeToolTip": "Controllers\\CommonController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAcwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:07:00.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommonModel.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\CommonModel.cs",
+              "RelativeDocumentMoniker": "Models\\CommonModel.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\CommonModel.cs",
+              "RelativeToolTip": "Models\\CommonModel.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T08:03:29.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CommonRepo.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Common\\CommonRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\Common\\CommonRepo.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Common\\CommonRepo.cs",
+              "RelativeToolTip": "Repository\\Common\\CommonRepo.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAIAwwDwBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T13:29:44.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountRepo.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Account\\AccountRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\Account\\AccountRepo.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Account\\AccountRepo.cs",
+              "RelativeToolTip": "Repository\\Account\\AccountRepo.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAIAwwJAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:27:54.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ValidateRequest.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Helpers\\ValidateRequest.cs",
+              "RelativeDocumentMoniker": "Helpers\\ValidateRequest.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Helpers\\ValidateRequest.cs",
+              "RelativeToolTip": "Helpers\\ValidateRequest.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAADwv4AAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T07:39:25.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SystemSecurity.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Security\\SystemSecurity.cs",
+              "RelativeDocumentMoniker": "Repository\\Security\\SystemSecurity.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Security\\SystemSecurity.cs",
+              "RelativeToolTip": "Repository\\Security\\SystemSecurity.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAIAwwBIBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:49:19.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\TokenController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TokenController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\TokenController.cs",
+              "RelativeToolTip": "Controllers\\TokenController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:58:36.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-13T07:47:32.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAGoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:43:23.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StandingOrderController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\StandingOrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StandingOrderController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\StandingOrderController.cs",
+              "RelativeToolTip": "Controllers\\StandingOrderController.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAAIBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:43:33.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SwiftController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\SwiftController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SwiftController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\SwiftController.cs",
+              "RelativeToolTip": "Controllers\\SwiftController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAACwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:43:50.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MiniStatementController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\MiniStatementController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MiniStatementController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\MiniStatementController.cs",
+              "RelativeToolTip": "Controllers\\MiniStatementController.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAAAF0BAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:42:55.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoanController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "Controllers\\LoanController.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAAAFsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:41:32.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoanCalculatorController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\LoanCalculatorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoanCalculatorController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\LoanCalculatorController.cs",
+              "RelativeToolTip": "Controllers\\LoanCalculatorController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:41:16.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GetLoanAppraisalStatusController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanAppraisalStatusController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GetLoanAppraisalStatusController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanAppraisalStatusController.cs",
+              "RelativeToolTip": "Controllers\\GetLoanAppraisalStatusController.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAAAPgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:40:54.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetLoanAppraisalDetailsController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanAppraisalDetailsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GetLoanAppraisalDetailsController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanAppraisalDetailsController.cs",
+              "RelativeToolTip": "Controllers\\GetLoanAppraisalDetailsController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:38:19.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DivRebatesController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DivRebatesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DivRebatesController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DivRebatesController.cs",
+              "RelativeToolTip": "Controllers\\DivRebatesController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAHkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:37:34.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DepositController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DepositController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepositController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DepositController.cs",
+              "RelativeToolTip": "Controllers\\DepositController.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAAAC0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:21:50.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DashBoardetailsControllers.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DashBoardetailsControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashBoardetailsControllers.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DashBoardetailsControllers.cs",
+              "RelativeToolTip": "Controllers\\DashBoardetailsControllers.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:37:06.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\DataAccess\\Constants.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Constants.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\DataAccess\\Constants.cs",
+              "RelativeToolTip": "DataAccess\\Constants.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAiwAQBAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T11:08:52.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ChequeController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ChequeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ChequeController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ChequeController.cs",
+              "RelativeToolTip": "Controllers\\ChequeController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABABAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:27:07.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CardManagementController.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\CardManagementController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CardManagementController.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\CardManagementController.cs",
+              "RelativeToolTip": "Controllers\\CardManagementController.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAAAL4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:26:17.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TransactionsRepo.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Transactions\\TransactionsRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\Transactions\\TransactionsRepo.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Transactions\\TransactionsRepo.cs",
+              "RelativeToolTip": "Repository\\Transactions\\TransactionsRepo.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwCQAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T10:28:06.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:13:08.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AccountModel.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\AccountModel.cs",
+              "RelativeDocumentMoniker": "Models\\AccountModel.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\AccountModel.cs",
+              "RelativeToolTip": "Models\\AccountModel.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:08:47.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ISystemSecurity.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Security\\ISystemSecurity.cs",
+              "RelativeDocumentMoniker": "Repository\\Security\\ISystemSecurity.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Security\\ISystemSecurity.cs",
+              "RelativeToolTip": "Repository\\Security\\ISystemSecurity.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIA9wBkAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T07:49:13.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ICommonRepo.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Common\\ICommonRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\Common\\ICommonRepo.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Common\\ICommonRepo.cs",
+              "RelativeToolTip": "Repository\\Common\\ICommonRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T13:20:35.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthenticateUser.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Helpers\\AuthenticateUser.cs",
+              "RelativeDocumentMoniker": "Helpers\\AuthenticateUser.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Helpers\\AuthenticateUser.cs",
+              "RelativeToolTip": "Helpers\\AuthenticateUser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAawAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T07:31:07.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ITransactionsRepo.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Transactions\\ITransactionsRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\Transactions\\ITransactionsRepo.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Transactions\\ITransactionsRepo.cs",
+              "RelativeToolTip": "Repository\\Transactions\\ITransactionsRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T10:25:01.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClientModel.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\ClientModel.cs",
+              "RelativeDocumentMoniker": "Models\\ClientModel.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\ClientModel.cs",
+              "RelativeToolTip": "Models\\ClientModel.cs",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAEwFsBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T13:01:41.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoansRepo.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Loans\\LoansRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\Loans\\LoansRepo.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Loans\\LoansRepo.cs",
+              "RelativeToolTip": "Repository\\Loans\\LoansRepo.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAMwA4BAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:55:11.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DataReaderExtensions.cs",
+              "DocumentMoniker": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\DataAccess\\DataReaderExtensions.cs",
+              "RelativeDocumentMoniker": "DataAccess\\DataReaderExtensions.cs",
+              "ToolTip": "D:\\CS PROJECTS\\CS PROJECTS\\Aemfi Matamamen API for 3rd party\\BRGateway24-Api\\BRGateway24-Sidama\\DataAccess\\DataReaderExtensions.cs",
+              "RelativeToolTip": "DataAccess\\DataReaderExtensions.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:50:11.822Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
