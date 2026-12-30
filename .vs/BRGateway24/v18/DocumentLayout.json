@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\db_scripts\\p_transactionreversalgwy24-og.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:db_scripts\\p_transactionreversalgwy24-og.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\repository\\loans\\loansrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\loans\\loansrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\repository\\transactions\\transactionsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\transactions\\transactionsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\repository\\loans\\loansrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:repository\\loans\\loansrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -169,6 +173,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\dataaccess\\datareaderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:dataaccess\\datareaderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|d:\\projects\\brgateway24-api\\brgateway24-sidama\\db_scripts\\p_transactionreversalgwy24-og.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{D55F4B8C-BBA5-48FE-ACF3-7EC2CF25F4C5}|BRGateway24.csproj|solutionrelative:db_scripts\\p_transactionreversalgwy24-og.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -178,11 +186,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 0,
+              "Title": "p_TransactionReversalGwy24-OG.sql ",
+              "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\DB_Scripts\\p_TransactionReversalGwy24-OG.sql",
+              "RelativeDocumentMoniker": "DB_Scripts\\p_TransactionReversalGwy24-OG.sql",
+              "ToolTip": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\DB_Scripts\\p_TransactionReversalGwy24-OG.sql",
+              "RelativeToolTip": "DB_Scripts\\p_TransactionReversalGwy24-OG.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-30T12:45:54.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",
@@ -194,7 +214,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "WelfareManagementModel.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\WelfareManagementModel.cs",
               "RelativeDocumentMoniker": "Models\\WelfareManagementModel.cs",
@@ -206,7 +226,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "GetDashBoardetailsModel.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\GetDashBoardetailsModel.cs",
               "RelativeDocumentMoniker": "Models\\GetDashBoardetailsModel.cs",
@@ -219,7 +239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "DivRebatesModel.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\DivRebatesModel.cs",
               "RelativeDocumentMoniker": "Models\\DivRebatesModel.cs",
@@ -232,7 +252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "AccountController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
@@ -245,20 +265,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "TransactionController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\TransactionController.cs",
               "RelativeDocumentMoniker": "Controllers\\TransactionController.cs",
               "ToolTip": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\TransactionController.cs",
               "RelativeToolTip": "Controllers\\TransactionController.cs",
-              "ViewState": "AgIAAEADAAAAAAAAAAAiwEMDAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAEADAAAAAAAAAAAiwEYDAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-11T09:40:30.715Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "TransactionModel.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\TransactionModel.cs",
               "RelativeDocumentMoniker": "Models\\TransactionModel.cs",
@@ -271,7 +291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "ClientController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ClientController.cs",
               "RelativeDocumentMoniker": "Controllers\\ClientController.cs",
@@ -284,7 +304,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -297,7 +317,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "WelfareManagementController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\WelfareManagementController.cs",
               "RelativeDocumentMoniker": "Controllers\\WelfareManagementController.cs",
@@ -310,7 +330,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "GetLoanApplicationstatusControllers.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanApplicationstatusControllers.cs",
               "RelativeDocumentMoniker": "Controllers\\GetLoanApplicationstatusControllers.cs",
@@ -323,7 +343,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "CommonController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\CommonController.cs",
               "RelativeDocumentMoniker": "Controllers\\CommonController.cs",
@@ -336,7 +356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "CommonModel.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\CommonModel.cs",
               "RelativeDocumentMoniker": "Models\\CommonModel.cs",
@@ -349,7 +369,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "CommonRepo.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Common\\CommonRepo.cs",
               "RelativeDocumentMoniker": "Repository\\Common\\CommonRepo.cs",
@@ -362,7 +382,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "AccountRepo.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Account\\AccountRepo.cs",
               "RelativeDocumentMoniker": "Repository\\Account\\AccountRepo.cs",
@@ -375,7 +395,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "ValidateRequest.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Helpers\\ValidateRequest.cs",
               "RelativeDocumentMoniker": "Helpers\\ValidateRequest.cs",
@@ -388,7 +408,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "SystemSecurity.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Security\\SystemSecurity.cs",
               "RelativeDocumentMoniker": "Repository\\Security\\SystemSecurity.cs",
@@ -401,7 +421,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "TokenController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\TokenController.cs",
               "RelativeDocumentMoniker": "Controllers\\TokenController.cs",
@@ -414,7 +434,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -422,12 +442,11 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAEAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-11T09:40:31.043Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T09:40:31.043Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "ProductsController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ProductsController.cs",
               "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
@@ -440,7 +459,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "StandingOrderController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\StandingOrderController.cs",
               "RelativeDocumentMoniker": "Controllers\\StandingOrderController.cs",
@@ -453,7 +472,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "SwiftController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\SwiftController.cs",
               "RelativeDocumentMoniker": "Controllers\\SwiftController.cs",
@@ -466,7 +485,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "MiniStatementController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\MiniStatementController.cs",
               "RelativeDocumentMoniker": "Controllers\\MiniStatementController.cs",
@@ -479,7 +498,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "LoanController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\LoanController.cs",
               "RelativeDocumentMoniker": "Controllers\\LoanController.cs",
@@ -492,7 +511,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "LoanCalculatorController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\LoanCalculatorController.cs",
               "RelativeDocumentMoniker": "Controllers\\LoanCalculatorController.cs",
@@ -505,7 +524,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "GetLoanAppraisalStatusController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanAppraisalStatusController.cs",
               "RelativeDocumentMoniker": "Controllers\\GetLoanAppraisalStatusController.cs",
@@ -518,7 +537,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "GetLoanAppraisalDetailsController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\GetLoanAppraisalDetailsController.cs",
               "RelativeDocumentMoniker": "Controllers\\GetLoanAppraisalDetailsController.cs",
@@ -531,7 +550,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "DivRebatesController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DivRebatesController.cs",
               "RelativeDocumentMoniker": "Controllers\\DivRebatesController.cs",
@@ -544,7 +563,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "DepositController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DepositController.cs",
               "RelativeDocumentMoniker": "Controllers\\DepositController.cs",
@@ -557,7 +576,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "DashBoardetailsControllers.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\DashBoardetailsControllers.cs",
               "RelativeDocumentMoniker": "Controllers\\DashBoardetailsControllers.cs",
@@ -570,7 +589,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "Constants.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\DataAccess\\Constants.cs",
               "RelativeDocumentMoniker": "DataAccess\\Constants.cs",
@@ -583,7 +602,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "ChequeController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\ChequeController.cs",
               "RelativeDocumentMoniker": "Controllers\\ChequeController.cs",
@@ -596,7 +615,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "CardManagementController.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Controllers\\CardManagementController.cs",
               "RelativeDocumentMoniker": "Controllers\\CardManagementController.cs",
@@ -609,7 +628,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "TransactionsRepo.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Transactions\\TransactionsRepo.cs",
               "RelativeDocumentMoniker": "Repository\\Transactions\\TransactionsRepo.cs",
@@ -622,7 +641,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "AccountModel.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\AccountModel.cs",
               "RelativeDocumentMoniker": "Models\\AccountModel.cs",
@@ -635,7 +654,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "ISystemSecurity.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Security\\ISystemSecurity.cs",
               "RelativeDocumentMoniker": "Repository\\Security\\ISystemSecurity.cs",
@@ -648,7 +667,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "ICommonRepo.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Common\\ICommonRepo.cs",
               "RelativeDocumentMoniker": "Repository\\Common\\ICommonRepo.cs",
@@ -660,7 +679,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "AuthenticateUser.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Helpers\\AuthenticateUser.cs",
               "RelativeDocumentMoniker": "Helpers\\AuthenticateUser.cs",
@@ -673,7 +692,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "ITransactionsRepo.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Transactions\\ITransactionsRepo.cs",
               "RelativeDocumentMoniker": "Repository\\Transactions\\ITransactionsRepo.cs",
@@ -685,7 +704,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "ClientModel.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Models\\ClientModel.cs",
               "RelativeDocumentMoniker": "Models\\ClientModel.cs",
@@ -698,20 +717,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "LoansRepo.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Loans\\LoansRepo.cs",
               "RelativeDocumentMoniker": "Repository\\Loans\\LoansRepo.cs",
               "ToolTip": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\Repository\\Loans\\LoansRepo.cs",
               "RelativeToolTip": "Repository\\Loans\\LoansRepo.cs",
-              "ViewState": "AgIAAMMAAAAAAAAAAAAuwMgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAuwMgAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-11T09:40:31.179Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": "DataReaderExtensions.cs",
               "DocumentMoniker": "D:\\Projects\\BRGateway24-Api\\BRGateway24-Sidama\\DataAccess\\DataReaderExtensions.cs",
               "RelativeDocumentMoniker": "DataAccess\\DataReaderExtensions.cs",
@@ -719,8 +738,7 @@
               "RelativeToolTip": "DataAccess\\DataReaderExtensions.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAQwBUAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T09:40:31.185Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T09:40:31.185Z"
             }
           ]
         }

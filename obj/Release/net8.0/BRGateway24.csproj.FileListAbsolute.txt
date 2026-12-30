@@ -362,3 +362,4 @@ D:\Projects\BRGateway24-Api\BRGateway24-Sidama\obj\Release\net8.0\BRGateway24.pd
 D:\Projects\BRGateway24-Api\BRGateway24-Sidama\obj\Release\net8.0\BRGateway24.genruntimeconfig.cache
 D:\Projects\BRGateway24-Api\BRGateway24-Sidama\obj\Release\net8.0\ref\BRGateway24.dll
 D:\Projects\BRGateway24-Api\BRGateway24-Sidama\bin\Release\net8.0\DBConn - Copy\DBConn.exe.config
+D:\Projects\BRGateway24-Api\BRGateway24-Sidama\obj\Release\net8.0\BRGateway24.sourcelink.json
